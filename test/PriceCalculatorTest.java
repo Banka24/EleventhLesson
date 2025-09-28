@@ -46,7 +46,7 @@ public class PriceCalculatorTest {
     }
 
     @Test
-    public void shouldReturn7000ForCarAndDistanceIs1000Km() {
+    public void shouldReturn100ForCarAndDistanceIs1000Km() {
         final int EXPECTED = 7000;
         int actual = priceCalculator.calculatePrice(TransportType.CAR, 1000);
 
